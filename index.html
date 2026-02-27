@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Ranjith K – Aspiring Software Developer from India. Portfolio showcasing projects, skills, and contact information." />
+  <title>Ranjith K | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">Ranjith<span>.</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="C:\Users\ranji\Downloads\ranjith_Resume (2).pdf" target="_blank" class="nav-resume">⬇ Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-bg-text" aria-hidden="true">DEV</div>
+    <div class="container hero-inner">
+      <div class="hero-eyebrow anim" style="--i:0">
+        <span class="dot"></span> Open to opportunities
+      </div>
+      <h1 class="hero-heading anim" style="--i:1">
+        Hey, I'm<br />
+        <span class="hero-name">Ranjith K</span>
+      </h1>
+      <p class="hero-sub anim" style="--i:2">Aspiring Software Developer</p>
+      <p class="hero-desc anim" style="--i:3">
+        Passionate about coding, problem&#8209;solving,<br class="br-hide" /> and building innovative solutions.
+      </p>
+      <div class="hero-actions anim" style="--i:4">
+        <a href="#projects" class="btn btn-em">View Projects</a>
+        <a href="ranjith_Resume (2).pdf" target="_blank" class="btn btn-dl">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          Download Resume
+        </a>
+        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+      </div>
+      <div class="hero-chips anim" style="--i:5">
+        <span>SQL</span><span>Python</span><span>Java</span><span>HTML</span><span>CSS</span>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="hs-bar"></div><span>scroll</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag">About Me</span>
+        <h2>Get to know <em>Ranjith</em></h2>
+      </div>
+      <div class="about-wrap">
+        <div class="about-photo reveal">
+          <div class="photo-frame">
+            <img src="CVV.jpg" alt="Ranjith K" class="photo-img"
+              onerror="this.style.display='none';document.getElementById('ab-init').style.display='flex';" />
+            <div class="photo-initials" id="ab-init">RK</div>
+          </div>
+          <div class="photo-badge">
+            <div class="pb-dot"></div>Available for Work
+          </div>
+        </div>
+        <div class="about-content reveal">
+          <p>I'm a passionate tech enthusiast and aspiring software developer from India. I love turning ideas into
+            reality through clean code and thoughtful design. My journey in technology has equipped me with a strong
+            foundation in programming, database management, and web development.</p>
+          <p>I thrive on challenges that push me to grow and learn. Whether it's designing elegant databases, building
+            web applications, or analysing data, I bring curiosity and dedication to every project I work on.</p>
+
+          <div class="about-meta">
+            <div class="am-item"><span class="am-lbl">Location</span><span class="am-val">India</span></div>
+            <div class="am-item"><span class="am-lbl">Degree</span><span class="am-val">B.Tech Graduate</span></div>
+            <div class="am-item"><span class="am-lbl">Email</span><span class="am-val"><a
+                  href="mailto:kranjithroy@gmail.com">kranjithroy@gmail.com</a></span></div>
+            <div class="am-item"><span class="am-lbl">Status</span><span class="am-val am-open">Open to Work</span>
+            </div>
+          </div>
+
+          <div class="interest-row">
+            <span>🎨 UI/UX Design</span>
+            <span>🗄️ Database</span>
+            <span>🌐 Web Dev</span>
+            <span>📊 Data Analysis</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section section-tinted">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag">My Work</span>
+        <h2>Featured <em>Projects</em></h2>
+      </div>
+      <div class="proj-grid">
+
+        <article class="proj-card reveal" id="proj-1">
+          <div class="pcard-top">
+            <span class="pcard-num">01</span>
+            <div class="pcard-icon"></div>
+          </div>
+          <h3>Employee Database Management System</h3>
+          <p>A comprehensive SQL-based system to manage employee records, departments, payroll, and performance data
+            with optimized queries and relational schema design.</p>
+          <div class="pcard-tags"><span>SQL</span><span>DB Design</span><span>RDBMS</span></div>
+          <a href="https://github.com/ranjithk" target="_blank" rel="noopener" class="pcard-link">
+            GitHub ↗
+          </a>
+        </article>
+
+        <article class="proj-card reveal" id="proj-2" style="--rd: 0.1s">
+          <div class="pcard-top">
+            <span class="pcard-num">02</span>
+            <div class="pcard-icon"></div>
+          </div>
+          <h3>Social Media Data Analysis</h3>
+          <p>An Excel-based data analysis project that processes social media engagement metrics, identifying trends
+            using pivot tables, charts, and statistical functions.</p>
+          <div class="pcard-tags"><span>MS Excel</span><span>Data Analysis</span><span>Visualisation</span></div>
+          <a href="https://github.com/ranjithk" target="_blank" rel="noopener" class="pcard-link">
+            GitHub ↗
+          </a>
+        </article>
+
+        <article class="proj-card reveal" id="proj-3" style="--rd: 0.2s">
+          <div class="pcard-top">
+            <span class="pcard-num">03</span>
+            <div class="pcard-icon"></div>
+          </div>
+          <h3>Java to Python Conversion Programs</h3>
+          <p>A collection of programs demonstrating translation of Java algorithms into Python, highlighting syntax
+            differences, OOP concepts, and idiomatic approaches.</p>
+          <div class="pcard-tags"><span>Java</span><span>Python</span><span>OOP</span></div>
+          <a href="https://github.com/ranjithk" target="_blank" rel="noopener" class="pcard-link">
+            GitHub ↗
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS — NO PERCENTAGES, badge-only grid -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Tech Stack</span>
+        <h2>Skills &amp; <em>Tools</em></h2>
+      </div>
+      <div class="skills-wrap">
+
+        <div class="skill-group reveal">
+          <h3 class="sg-title">Programming Languages</h3>
+          <div class="sg-badges">
+            <span class="sbadge sbadge-em">Python</span>
+            <span class="sbadge sbadge-em">Java</span>
+            <!-- 
+            <span class="sbadge sbadge-em">C</span>
+            <span class="sbadge sbadge-em">C++</span>
+            -->
+            <span class="sbadge sbadge-em">HTML</span>
+            <span class="sbadge sbadge-em">CSS</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="sg-title">Database</h3>
+          <div class="sg-badges">
+            <span class="sbadge sbadge-amber">SQL</span>
+            <span class="sbadge sbadge-amber">Database Design</span>
+            <span class="sbadge sbadge-amber">Data Modelling</span>
+            <span class="sbadge sbadge-amber">RDBMS</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="sg-title">🛠️ Tools &amp; Software</h3>
+          <div class="sg-tools">
+            <div class="stool"><span></span>MS Excel</div>
+            <div class="stool"><span></span>Canva</div>
+            <div class="stool"><span></span>Figma</div>
+            <div class="stool"><span></span>AutoCAD</div>
+            <div class="stool"><span></span>Google Sheets</div>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="sg-title">Soft Skills</h3>
+          <div class="sg-badges">
+            <span class="sbadge">Problem Solving</span>
+            <span class="sbadge">Team Work</span>
+            <span class="sbadge">Communication</span>
+            <span class="sbadge">Critical Thinking</span>
+            <span class="sbadge">Adaptability</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="section section-tinted">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Achievements</span>
+        <div class="cert-grid">
+
+          <div class="cert-card reveal" id="cert-1">
+
+            <div class="cert-body">
+              <h3>Python IDLE</h3>
+              <span class="cert-issuer">Great Learning</span>
+              <p>Certified in Python programming using IDLE, covering core language fundamentals, scripting, and
+                practical coding exercises.</p>
+              <div class="cert-footer">
+                <span class="cert-badge">2024</span>
+                <a href="python.png" class="cert-link">View ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="cert-card reveal" id="cert-2" style="--rd:0.1s">
+
+            <div class="cert-body">
+              <h3>Data Structures and Algorithms</h3>
+              <span class="cert-issuer">Infosys Springboard</span>
+              <p>Completed certification on core DSA concepts including arrays, linked lists, trees, sorting, and
+                algorithmic problem-solving.</p>
+              <div class="cert-footer">
+                <span class="cert-badge">2024</span>
+                <a href="dsa.png" class="cert-link">View ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="cert-card reveal" id="cert-3" style="--rd:0.2s">
+
+            <div class="cert-body">
+              <h3>Excel Bootcamp</h3>
+              <span class="cert-issuer">LetsUpgrade</span>
+              <p>Earned bootcamp certification covering Microsoft Excel from basics to advanced — formulas, pivot
+                tables, data analysis, and visualisation.</p>
+              <div class="cert-footer">
+                <span class="cert-badge">2026</span>
+                <a href="excel.png" class="cert-link">View ↗</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section-tinted">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Contact</span>
+        <h2>Let's <em>Connect</em></h2>
+      </div>
+      <div class="contact-wrap">
+        <div class="contact-left reveal">
+          <p>I'm currently open to new opportunities. Whether you have a project in mind, a question, or just want to
+            say hi — my inbox is always open!</p>
+          <div class="clinks">
+            <a href="mailto:kranjithroy@gmail.com" class="clink-row" id="c-email">
+              <div class="clr-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <div>
+                <div class="clr-label">Email</div>
+                <div class="clr-val">kranjithroy@gmail.com</div>
+              </div>
+            </a>
+            <a href="https://tinyurl.com/bdhsceec" target="_blank" rel="noopener" class="clink-row" id="c-li">
+              <div class="clr-icon clr-li">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                </svg>
+              </div>
+              <div>
+                <div class="clr-label">LinkedIn</div>
+                <div class="clr-val">linkedin.com/in/ranjithk</div>
+              </div>
+            </a>
+            <a href="http://github.com/ranjithk" target="_blank" rel="noopener" class="clink-row" id="c-gh">
+              <div class="clr-icon clr-gh">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                </svg>
+              </div>
+              <div>
+                <div class="clr-label">GitHub</div>
+                <div class="clr-val">github.com/ranjithk</div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <!--
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="field">
+            <label for="form-name">Your Name</label>
+            <input type="text" id="form-name" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="field">
+            <label for="form-email">Email Address</label>
+            <input type="email" id="form-email" name="email" placeholder="john@example.com" required />
+          </div>
+          <div class="field">
+            <label for="form-message">Message</label>
+            <textarea id="form-message" name="message" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-em btn-block" id="submit-btn">
+            <span class="btn-text">Send Message</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
+          </button>
+          <div class="form-ok" id="form-success" hidden>✅ Message sent! I'll be in touch soon.</div>
+        </form>
+      -->
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo">Ranjith<span>.</span></a>
+      <p>© 2026 Ranjith K &nbsp;·&nbsp; Made with passion in India 🇮🇳</p>
+      <div class="ft-socials">
+        <a href="http://github.com/ranjithk" target="_blank" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+          </svg>
+        </a>
+        <a href="https://tinyurl.com/bdhsceec" target="_blank" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#home" class="btt" id="back-to-top" aria-label="Back to top">↑</a>
+  <script src="script.js"></script>
+</body>
+
+</html>
